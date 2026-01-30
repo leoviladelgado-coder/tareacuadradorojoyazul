@@ -1,0 +1,27 @@
+.padre {
+  border: 5px solid #000;
+  width: 250px;
+  height: 250px;
+  box-sizing: border-box;
+  position: relative;
+
+
+}
+
+.cuadradorojo {
+  background-color: red;
+   border: 5px solid red;
+  width: 150px;
+  height: 150px;
+
+
+}
+
+.cuadradoazul {
+  background-color: #09F;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  bottom: 50px;
+  left: 100px;
+}
